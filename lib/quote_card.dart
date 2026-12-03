@@ -18,7 +18,7 @@ class QuoteCard extends StatelessWidget {
       margin: const EdgeInsets.all(20),
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
-        color: Colors.white.withOpacity(0.9),
+        color: Colors.white70,
         borderRadius: BorderRadius.circular(20),
         boxShadow: const [
           BoxShadow(
