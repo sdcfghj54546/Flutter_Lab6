@@ -1,17 +1,44 @@
-# my_app_konovalova
+# Приложение "Цитата дня"
 
-A new Flutter project.
+Приложение на Flutter, которое показывает случайную цитату с картинкой при нажатии на кнопку. Тема: "Цитата дня"
 
-## Getting Started
+## Автор
 
-This project is a starting point for a Flutter application.
+**ФИО:** Коновалова Ангелина
+**Группа:** ИСП242
+**Дата сдачи:** 03.12.2026
 
-A few resources to get you started if this is your first Flutter project:
+## Стек и версии
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Flutter:** 3.50.0
+- **Dart:** 3.14.0
+- **Платформа:** Web
+- **IDE:** VS Code
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Скриншот приложения
+
+![Скриншот](img/step6_konovalova.jpg)
+
+## Структура проекта (папка lib/)
+
+- `main.dart` — точка входа, настройка MaterialApp
+- `gradient_container.dart` — StatelessWidget для отрисовки градиентного фона
+- `quote_card.dart` — StatelessWidget для отображения карточки с цитатой (принимает данные через параметры)
+- `quote_generator.dart` — StatefulWidget, содержит логику случайного выбора цитаты и кнопку
+
+## Как запустить
+
+```bash
+git clone https://github.com/sdcfghj54546/Flutter_Lab6.git
+cd my_app_konovalova
+flutter pub get
+flutter run -d chrome
+```
+
+## Что изучили:
+
+- Закрепили навыки построения UI с помощью дерева виджетов.
+- Научились передавать данные между виджетами через параметры конструктора.
+- Освоили управление состоянием с помощью StatefulWidget и setState().
+- Научились использовать генератор случайных чисел Random из dart:math.
+- Закрепили работу с локальными изображениями (assets).
