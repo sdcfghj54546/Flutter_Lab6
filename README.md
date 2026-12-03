@@ -17,7 +17,7 @@
 
 ## Скриншот приложения
 
-![Скриншот](img/step6_konovalova.jpg)
+![Скриншот](img/step6_konovalova.png)
 
 ## Структура проекта (папка lib/)
 
